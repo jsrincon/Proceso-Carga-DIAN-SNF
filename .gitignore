@@ -1,0 +1,19 @@
+# Excluir credenciales sensibles
+snowflake_credentials.json
+
+# Carpetas a ignorar
+Datos/
+Data/Correlativas/
+Metodologia/
+PROCESO CORRELATIVAS/
+
+# Excluir notebooks pesadas o que no quieras compartir
+Coding/2025_06_19_DIAN_Procesar_exportaciones_y_subir_a_Snowflake.ipynb
+Coding/Creacion_Arquitectura_Snowflake.ipynb
+
+# Archivos del sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.log
